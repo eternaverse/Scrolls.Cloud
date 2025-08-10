@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll Cloud – Multichain Verification</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header / Hero Section -->
+    <header class="hero">
+      <div class="overlay"></div>
+      <nav class="navbar">
+        <a href="index.html" class="logo">Scroll Cloud</a>
+        <ul class="nav-links">
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#ecosystem">Ecosystem</a></li>
+          <li><a href="verify.html" class="cta">Launch Tool</a></li>
+        </ul>
+      </nav>
+      <div class="hero-content">
+        <h1>Unified Multichain Verification</h1>
+        <p>
+          Verify addresses and assets across Ethereum, Scroll and dozens of other
+          chains with a single tool. Experience the future of on‑chain trust.
+        </p>
+        <a href="verify.html" class="button">Get Started</a>
+      </div>
+    </header>
+
+    <!-- Main Sections -->
+    <main>
+      <!-- Features Section -->
+      <section id="features" class="features">
+        <h2>Key Features</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>Multichain Support</h3>
+            <p>
+              Quickly verify addresses on Ethereum, Scroll and other popular
+              networks. Our tool leverages the Etherscan V2 API to provide
+              unified data across more than 50 supported chains.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Checksum Validation</h3>
+            <p>
+              Automatic conversion to EIP‑55 checksummed addresses ensures
+              accurate and secure inputs every time.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Lightweight & Privacy‑Friendly</h3>
+            <p>
+              All verification happens client‑side. Your addresses are never
+              stored on our servers.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ecosystem Section -->
+      <section id="ecosystem" class="ecosystem">
+        <h2>Our Ecosystem</h2>
+        <p>
+          Scroll Cloud is part of a growing ecosystem of decentralised tools
+          built to support developers and users on the next generation of
+          blockchains. Our focus is on usability, security and interoperability.
+        </p>
+        <ul class="ecosystem-list">
+          <li><strong>AGI Integration:</strong> integrate AI and smart
+          contract data into intuitive workflows.</li>
+          <li><strong>Scrolls:</strong> a lightweight framework for building
+          cross‑chain dApps with zero‑knowledge proofs.</li>
+          <li><strong>Open Source:</strong> our code is open for audit and
+          contributions, promoting transparency and community growth.</li>
+        </ul>
+      </section>
+
+      <!-- Call to Action Section -->
+      <section class="cta-section">
+        <h2>Ready to verify your first address?</h2>
+        <a href="verify.html" class="button">Launch Verification Tool</a>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> Scroll Cloud. All rights reserved.</p>
+      <p class="small">Built with ❤️ by the community.</p>
+    </footer>
+    <!-- Scripts -->
+    <script>
+      // Update the footer year dynamically
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
